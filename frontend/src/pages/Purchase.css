@@ -1,0 +1,53 @@
+.purchase-page {
+  animation: fadeIn var(--transition-normal);
+  min-height: calc(100vh - 120px);
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Simulated background image effect like the BMW one */
+.theme-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 80% 50%, rgba(49, 130, 206, 0.15), transparent 50%),
+              linear-gradient(to right, #0F1115 40%, rgba(15, 17, 21, 0.8));
+  z-index: 0;
+  pointer-events: none;
+}
+
+.purchase-container {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0;
+}
+
+.read-only-val {
+  padding: 0.75rem;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  font-family: monospace;
+  font-size: 1.125rem;
+}
+
+.read-only-val.highlight {
+  color: var(--text-primary);
+}
+
+.read-only-val.total-amount {
+  color: var(--accent-color);
+  font-weight: 700;
+  font-size: 1.25rem;
+  background-color: rgba(49, 130, 206, 0.05);
+  border-color: rgba(49, 130, 206, 0.2);
+}
+
+.mt-4 {
+  margin-top: 2rem;
+}

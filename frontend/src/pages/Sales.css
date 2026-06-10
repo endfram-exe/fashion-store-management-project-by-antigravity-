@@ -1,0 +1,58 @@
+.sales-page {
+  animation: fadeIn var(--transition-normal);
+  min-height: calc(100vh - 120px);
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* Simulated background image effect like the Seiko one */
+.theme-bg-seiko::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 85% 50%, rgba(212, 175, 55, 0.1), transparent 40%),
+              linear-gradient(to right, #111111 45%, rgba(17, 17, 17, 0.8));
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sales-container {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0;
+}
+
+.stock-info {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.stock-info .success {
+  color: var(--success-color);
+  font-weight: 600;
+}
+
+.stock-info .danger {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+.read-only-val.strike {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.bg-gold {
+  background-color: #D4AF37;
+  color: #111;
+}
+
+.bg-gold:hover {
+  background-color: #C5A017;
+}
